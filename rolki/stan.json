@@ -1,19 +1,19 @@
 {
-  "scenariusz": 60,
-  "kiedy": "2026-11-28T13:03:14.845Z",
+  "scenariusz": 65,
+  "kiedy": "2026-11-29T13:27:52.749Z",
   "muzyka": 3,
-  "wydanie": 152,
+  "wydanie": 153,
   "grafikaScen": 7,
   "tloGrafika": 0,
   "muzykaGrafika": 12,
   "typRolki": 0,
   "slotRolki": 0,
   "muzykaOstatnie": [
+    "mx-sport-126.mp3",
     "mx-hiphop-282.mp3",
     "mx-energia-1103.mp3",
     "mx-funk-1109.mp3",
     "pxb-beats-workout-34sec.mp3",
-    "mx-hiphop-224.mp3",
-    "mx-energia-1082.mp3"
+    "mx-hiphop-224.mp3"
   ]
 }

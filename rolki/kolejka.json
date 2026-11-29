@@ -4133,5 +4133,53 @@
     "tytulYT": "Nazwa rabatu w sklepie internetowym | błąd w promocji",
     "opisYT": "Kupujący widzi nazwę rabatu. Napisz ją dla niego.\n\nW wielu sklepach tytuł zniżki pokazuje się w koszyku i na potwierdzeniu. Bez dat, nazw agencji i skrótów: krótko, w języku klienta, z tym, co dostaje.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#marketingdlafirm #rolki #stronainternetowa #sprzedaz #zovu",
     "podpisTT": "Kupujący widzi nazwę rabatu. Napisz ją dla niego.\n\nW wielu sklepach tytuł zniżki pokazuje się w koszyku i na potwierdzeniu.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\n#marketingdlafirm #rolki #stronainternetowa #sprzedaz"
+  },
+  {
+    "plik": "auto-2026-11-29-1.mp4",
+    "kiedy": "2026-12-01T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Dlaczego po twojej rolce nikt nie pisze.\n\nKoniec filmu to miejsce na jedno zadanie dla widza, a nie na logo. Jedno słowo do wysłania jest łatwiejsze niż wymyślanie pytania. Od razu widać też, ile osób przyszło z konkretnej rolki.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#wlasnafirma #reklama #rolkidlafirm #wideomarketing #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-bol-wrzucasz-a-nikt-nie-pisze.mp4",
+    "scenariusz": "bol-wrzucasz-a-nikt-nie-pisze",
+    "forma": "blad",
+    "temat": "koniec rolki, po którym ktoś pisze",
+    "dlugosc": 16.22,
+    "planow": 16,
+    "tempo": [
+      4.1,
+      4,
+      5.5,
+      5.2,
+      6,
+      5.6
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "papier",
+      "font": "tight8",
+      "muzyka": "mx-sport-126.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "wyslij",
+      "style": [
+        "slowo",
+        "post",
+        "mem"
+      ],
+      "przejscia": [
+        "szyba",
+        "blysk"
+      ]
+    },
+    "hak_typ": "bol",
+    "tytulYT": "Jak zakończyć rolkę, żeby klienci pisali | rolki dla firm",
+    "opisYT": "Dlaczego po twojej rolce nikt nie pisze.\n\nKoniec filmu to miejsce na jedno zadanie dla widza, a nie na logo. Jedno słowo do wysłania jest łatwiejsze niż wymyślanie pytania. Od razu widać też, ile osób przyszło z konkretnej rolki.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\nzovu.pl\n\n#wlasnafirma #reklama #rolkidlafirm #wideomarketing #zovu",
+    "podpisTT": "Dlaczego po twojej rolce nikt nie pisze.\n\nKoniec filmu to miejsce na jedno zadanie dla widza, a nie na logo.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#wlasnafirma #reklama #rolkidlafirm #wideomarketing"
   }
 ]
