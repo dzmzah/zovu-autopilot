@@ -254,7 +254,10 @@ for (const poz of kolejka) {
   // Поэтому первым идёт Buffer: их приложение аудит прошло, публикует само,
   // файл берёт по ссылке из этого же публичного репозитория. Своя отправка
   // остаётся запасной — на случай, если Buffer откажет.
-  if (sieci.includes('tt')) {
+  // 02.12.2026 Захар: ТикТок через Buffer/API даёт 0 просмотров — теперь ролик
+  // заливается вручную-как-человек из браузера на ПК (D:/My AI/_narzedzia/tiktok_zovu).
+  // Вернуть старый путь: переменная TT_PRZEZ_API=1.
+  if (sieci.includes('tt') && process.env.TT_PRZEZ_API === '1') {
     const plik = path.join(DIR, 'rolki', poz.plik);
     let wyszlo = false;
 
