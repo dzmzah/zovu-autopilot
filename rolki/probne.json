@@ -240,18 +240,6 @@
     "kiedy": "2026-11-18T22:16:55.570Z"
   },
   {
-    "dzien": "2026-11-28",
-    "plik": "auto-2026-11-20-1.mp4",
-    "scenariusz": "Ile kosztuje rolka, jeśli robisz ją sam",
-    "oryginal": "17914189959560611",
-    "ocena": 79.53,
-    "strategia": "SS_PERFORMANCE",
-    "podpis": "Ile kosztuje rolka, jeśli robisz ją sam.",
-    "status": "blad",
-    "blad": "me/media: {\"message\":\"Application does not have permission for this action\",\"type\":\"OAuthException\",\"code\":10,\"error_subcode\":2207081,\"is_transient\":false,\"error_user_title\":\"Trial Reel Not Enough Followers\",\"error_user_msg\":\"The instagram account does not meet the trial reel follower requirement to",
-    "kiedy": "2026-11-28T21:51:46.413Z"
-  },
-  {
     "dzien": "2026-12-02",
     "plik": "auto-2026-11-09-1.mp4",
     "scenariusz": "wnetrze-ktore-robi-reklame",
@@ -262,5 +250,17 @@
     "status": "blad",
     "blad": "me/media: {\"message\":\"Application does not have permission for this action\",\"type\":\"OAuthException\",\"code\":10,\"error_subcode\":2207081,\"is_transient\":false,\"error_user_title\":\"Trial Reel Not Enough Followers\",\"error_user_msg\":\"The instagram account does not meet the trial reel follower requirement to",
     "kiedy": "2026-12-02T12:38:36.612Z"
+  },
+  {
+    "dzien": "2026-12-03",
+    "plik": "auto-2026-11-20-1.mp4",
+    "scenariusz": "Ile kosztuje rolka, jeśli robisz ją sam",
+    "oryginal": "17914189959560611",
+    "ocena": 78.36,
+    "strategia": "SS_PERFORMANCE",
+    "podpis": "Ile kosztuje rolka, jeśli robisz ją sam.",
+    "status": "blad",
+    "blad": "me/media: {\"message\":\"Application does not have permission for this action\",\"type\":\"OAuthException\",\"code\":10,\"error_subcode\":2207081,\"is_transient\":false,\"error_user_title\":\"Trial Reel Not Enough Followers\",\"error_user_msg\":\"The instagram account does not meet the trial reel follower requirement to",
+    "kiedy": "2026-12-03T16:50:01.782Z"
   }
 ]
