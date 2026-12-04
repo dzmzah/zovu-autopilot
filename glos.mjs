@@ -509,7 +509,7 @@ const GEMINI_MODEL = 'gemini-2.5-flash-preview-tts';
 // модель принимает за текст: проба 31.08 дала дубли на 655 секунд вместо
 // пятнадцати — она читала саму инструкцию и уходила в петлю.
 export const GEMINI_PODANIE =
-  'Przeczytaj spokojnie i ciepło, jak polski lektor reklamowy, z pauzami między zdaniami:';
+  'Przeczytaj żywo i pewnie, w tempie polskiej reklamy w social mediach, bez długich pauz:';
 
 async function powiedzGemini(tekst, wyjscie, { klucz, glos, podanie }) {
   const body = {
@@ -536,7 +536,9 @@ async function powiedzGemini(tekst, wyjscie, { klucz, glos, podanie }) {
     if (r.ok) {
       const j = await r.json();
       const b64 = j.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
-      if (!b64) throw new Error('Gemini вернул ответ без звука');
+      // Пустой ответ у бесплатного Gemini бывает случайно (04.12 уронил сборку
+      // целиком) — это та же «занятость», пробуем ещё раз, а не падаем.
+      if (!b64) { ostatni = 'пустой ответ'; console.warn('[glos] Gemini вернул пустой ответ — пробую снова'); await new Promise((res) => setTimeout(res, 8000)); continue; }
       // Отдаётся сырой PCM: 16 бит, моно, 24 кГц. Заголовка wav в нём нет,
       // поэтому формат ffmpeg надо назвать руками — иначе он видит мусор.
       const surowy = wyjscie + '.pcm';
@@ -783,6 +785,37 @@ const TEMPO_MIN = 3.9;
 
 function sylaby(tekst) {
   return (String(tekst).toLowerCase().match(/[aeiouyąęó]+/g) || []).length;
+}
+
+// Gemini читает каждый раз по-разному: 04.12 одна и та же фраза вышла то
+// 3.7 слог/с, то 0.7 (почти тишина), а внутри фраз висели паузы по секунде —
+// проверка ролика ловила «провал звука». Поэтому у Gemini дубль принимаем
+// только по замеру: длинные паузы внутри ужимаем, темп мерим, негодный дубль
+// перезаказываем (до трёх раз), а чуть медленный подгоняем atempo.
+async function gemiNaGotowo(tekstMowy, tekst, surowy, gotowy, gemini) {
+  const syl = sylaby(tekst);
+  let najlepszy = null;
+  for (let proba = 0; proba < 3; proba++) {
+    await powiedzGemini(tekstMowy, surowy, gemini);
+    const [p1, p2] = await granicaMowy(surowy);
+    const tmp = gotowy + `.g${proba}.wav`;
+    await ffmpeg([
+      '-ss', p1.toFixed(3), '-to', p2.toFixed(3), '-i', surowy,
+      '-af', 'silenceremove=stop_periods=-1:stop_duration=0.35:stop_threshold=-42dB:stop_silence=0.18,aformat=channel_layouts=stereo,aresample=48000',
+      '-c:a', 'pcm_s16le', tmp,
+    ]);
+    const d = await trwanie(tmp);
+    const tempo = syl && d > 0 ? syl / d : 0;
+    console.log(`[glos] Gemini дубль ${proba + 1}: ${d.toFixed(2)} с, ${tempo.toFixed(2)} слог/с`);
+    if (!najlepszy || Math.abs(tempo - TEMPO_CEL) < Math.abs(najlepszy.tempo - TEMPO_CEL)) najlepszy = { tmp, tempo };
+    if (tempo >= 3.3 && tempo <= 7.5) break;
+  }
+  if (!najlepszy || najlepszy.tempo < 1.5) throw new Error('Gemini: три дубля без нормальной речи');
+  if (najlepszy.tempo < TEMPO_MIN) {
+    const wsp = Math.min(1.4, 4.6 / najlepszy.tempo);
+    await ffmpeg(['-i', najlepszy.tmp, '-filter:a', `atempo=${wsp.toFixed(4)}`, '-c:a', 'pcm_s16le', gotowy]);
+    console.log(`[glos] Gemini: ускорил ×${wsp.toFixed(2)}`);
+  } else await copyFile(najlepszy.tmp, gotowy);
 }
 
 async function wyrownajTempo(plik, tekst, kat, i) {
@@ -1184,6 +1217,7 @@ export async function zbudujGlos(
           doWymowy(f),
           eleven?.glos || google?.glos || gemini?.glos || azure?.glos || model,
           f.glos || {},
+          gemini ? 'gemini-v2' : '',
         ])
       )
       .digest('hex')
@@ -1225,11 +1259,12 @@ export async function zbudujGlos(
       } else if (google) {
         await powiedzGoogle(doWymowy(f), surowy, { ...google, tempo: f.tempo });
       } else if (gemini) {
-        await powiedzGemini(doWymowy(f), surowy, { ...gemini, podanie: f.podanie });
+        await gemiNaGotowo(doWymowy(f), f.tekst, surowy, gotowy, { ...gemini, podanie: f.podanie });
       } else if (azure) await powiedzAzure(doWymowy(f), surowy, azure);
       else await powiedz(doWymowy(f), surowy, model);
       nowych++;
 
+      if (gemini) { await copyFile(gotowy, wKeszu); } else {
       // Края подрезаем ПО ЗАМЕРУ, а не фильтром `silenceremove`: тот убирает
       // тишину и внутри фразы тоже — «Twoje posty nie sprzedają?» усыхало с
       // 1.58 до 0.60 секунды, речь превращалась в скороговорку.
@@ -1240,6 +1275,7 @@ export async function zbudujGlos(
         '-c:a', 'pcm_s16le', gotowy,
       ]);
       await copyFile(gotowy, wKeszu);
+      }
     }
 
     const d = await wyrownajTempo(gotowy, f.tekst, kat, i);
