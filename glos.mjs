@@ -1344,7 +1344,22 @@ export async function zbudujGlos(
   ]);
 
   console.log(`[glos] фраз из кэша: ${zKeszu}, синтезировано заново: ${nowych}`);
-  const slowa = meta.flatMap((m) => rozlozSlowa(m.tekst, m.a, m.b));
+  // 05.12 Захар про Edge: «текст не совпадает со словами, то быстрее, то
+  // медленнее». Раскладка по длине слов внутри фразы врёт, когда диктор
+  // тянет одно слово и глотает другое. Поэтому и здесь ставим слова на
+  // услышанное whisper'ом время (файл уже со сдвигами — время абсолютное),
+  // а раскладка остаётся запасной для фраз, где число слов не сошлось.
+  let slyszane = null;
+  try {
+    slyszane = await wyrownaj(plik, frazy.map((f) => String(f.mowa || doWymowy(f)).trim().split(/\s+/).filter(Boolean)));
+  } catch (e) { console.warn('[glos] whisper не сработал: ' + e.message); }
+  if (slyszane) console.log(`[glos] слова по whisper (совпало ${(slyszane.trafien * 100).toFixed(0)} %)`);
+  const slowa = meta.flatMap((m, i) => {
+    const ekran = String(m.tekst).trim().split(/\s+/).filter(Boolean);
+    const czasy = slyszane?.slowa?.[i] || [];
+    if (!slyszane || ekran.length !== czasy.length) return rozlozSlowa(m.tekst, m.a, m.b);
+    return ekran.map((w, k) => ({ tekst: w, a: +czasy[k].a.toFixed(3), b: +czasy[k].b.toFixed(3) }));
+  });
   const dlugoscCala = +(await trwanie(plik)).toFixed(3);
 
   return { plik, frazy: meta, slowa, dlugosc: dlugoscCala };
