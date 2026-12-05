@@ -490,6 +490,35 @@ async function dubelGoogle(frazy, wyjscie, google) {
   return granice;
 }
 
+// ── Edge TTS (Microsoft, бесплатно, без ключа) ─────────────────────
+// 05.12: оплата Google закрыта, бесплатный Gemini даёт мало запросов в день.
+// Захар выбрал на слух pl-PL-MarekNeural («если нет ничего лучше — ок»).
+// Доступ неофициальный (как у браузера Edge) — может однажды закрыться.
+// Пакет ставим сами при первом вызове: воркфлоу правится только токеном со
+// scope workflow, а так провайдер работает в любой сборке без правки yml.
+let edgeGotowy = false;
+async function powiedzEdge(tekst, wyjscie, { glos, tempo }) {
+  if (!edgeGotowy) {
+    try { await execFileAsync('python', ['-c', 'import edge_tts']); }
+    catch { console.log('[glos] ставлю edge-tts'); await execFileAsync('python', ['-m', 'pip', 'install', '--quiet', 'edge-tts'], { maxBuffer: 1 << 24 }); }
+    edgeGotowy = true;
+  }
+  const mp3 = wyjscie + '.mp3';
+  let ostatni = '';
+  for (let proba = 0; proba < 4; proba++) {
+    try {
+      await execFileAsync('python', ['-m', 'edge_tts', '--voice', glos, '--rate=' + tempo, '--text', tekst, '--write-media', mp3], { maxBuffer: 1 << 24 });
+      await ffmpeg(['-i', mp3, '-c:a', 'pcm_s16le', '-ar', '48000', '-ac', '2', wyjscie]);
+      return;
+    } catch (e) {
+      ostatni = String(e.message || e).slice(0, 200);
+      console.warn('[glos] Edge не ответил — пробую снова: ' + ostatni);
+      await new Promise((res) => setTimeout(res, 5000));
+    }
+  }
+  throw new Error('Edge TTS ' + ostatni);
+}
+
 // ── Gemini TTS ────────────────────────────────────────────────────
 // Зачем он здесь. 31.08 бесплатный аккаунт ElevenLabs отказался отдавать
 // библиотечный голос через API («Free users cannot use library voices»), и
@@ -899,12 +928,16 @@ export async function zbudujGlos(
     !google && wybor === 'gemini' && kluczGem
       ? { klucz: kluczGem, glos: glosId || (await zEnv('GEMINI_VOICE')) || 'Charon' }
       : null;
+  const edge =
+    !google && !gemini && wybor === 'edge'
+      ? { glos: glosId || (await zEnv('EDGE_VOICE')) || 'pl-PL-MarekNeural', tempo: (await zEnv('EDGE_TEMPO')) || '+8%' }
+      : null;
   const eleven =
-    !google && !gemini && (wybor === 'eleven' || !wybor) && kluczEL && glosEL
+    !google && !gemini && !edge && (wybor === 'eleven' || !wybor) && kluczEL && glosEL
       ? { klucz: kluczEL, glos: glosEL, ustawienia }
       : null;
   const azure =
-    !google && !gemini && !eleven && (wybor === 'azure' || !wybor) && kluczAz
+    !google && !gemini && !edge && !eleven && (wybor === 'azure' || !wybor) && kluczAz
       ? { klucz: kluczAz, region, glos: (await zEnv('AZURE_VOICE')) || AZURE_GLOS }
       : null;
 
@@ -918,6 +951,8 @@ export async function zbudujGlos(
         ? 'Google ' + google.glos
         : gemini
         ? 'Gemini ' + gemini.glos
+        : edge
+        ? 'Edge ' + edge.glos
         : eleven
           ? 'ElevenLabs ' + eleven.glos
           : azure
@@ -1215,7 +1250,7 @@ export async function zbudujGlos(
       .update(
         JSON.stringify([
           doWymowy(f),
-          eleven?.glos || google?.glos || gemini?.glos || azure?.glos || model,
+          eleven?.glos || google?.glos || gemini?.glos || edge?.glos || azure?.glos || model,
           f.glos || {},
           gemini ? 'gemini-v2' : '',
         ])
@@ -1260,6 +1295,8 @@ export async function zbudujGlos(
         await powiedzGoogle(doWymowy(f), surowy, { ...google, tempo: f.tempo });
       } else if (gemini) {
         await gemiNaGotowo(doWymowy(f), f.tekst, surowy, gotowy, { ...gemini, podanie: f.podanie });
+      } else if (edge) {
+        await powiedzEdge(doWymowy(f), surowy, edge);
       } else if (azure) await powiedzAzure(doWymowy(f), surowy, azure);
       else await powiedz(doWymowy(f), surowy, model);
       nowych++;
