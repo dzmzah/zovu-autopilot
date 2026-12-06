@@ -4344,5 +4344,53 @@
     "tytulYT": "3 błędy w twoich postach | social media dla firmy",
     "opisYT": "3 błędy w twoich postach.\n\nZwykle to nie kwestia pomysłów ani budżetu. To trzy rzeczy, które robi prawie każdy — i każda z nich po cichu kosztuje klientów. Masz je w 20 sekund.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\nzovu.pl\n\n#socialmedia #wlasnafirma #tresci #prowadzeniesocialmedia #zovu",
     "podpisTT": "3 błędy w twoich postach.\n\nZwykle to nie kwestia pomysłów ani budżetu.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#socialmedia #wlasnafirma #tresci #prowadzeniesocialmedia"
+  },
+  {
+    "plik": "auto-2026-12-06-1.mp4",
+    "kiedy": "2026-12-08T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Ta rolka bez kamery.\n\nMówimy wprost, co u nas robi AI, a czego nie zrobi za nikogo. Obietnica „wszystko zrobi sztuczna inteligencja\" kończy się rozczarowaniem po pierwszym miesiącu.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#marketingdlafirm #rolki #automatyzacja #aiwmarketingu #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-co-robi-ai-a-czego-nie.mp4",
+    "scenariusz": "co-robi-ai-a-czego-nie",
+    "forma": "pod-prad",
+    "temat": "co robi AI w naszej pracy, a czego nie",
+    "dlugosc": 26.68,
+    "planow": 34,
+    "tempo": [
+      4.1,
+      4,
+      2.7,
+      2.3,
+      2.4,
+      3.7,
+      3
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "jasny",
+      "font": "miks",
+      "muzyka": "pxb-beats-workout-66sec.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "wyslij",
+      "style": [
+        "slowo",
+        "notatka",
+        "post"
+      ],
+      "przejscia": [
+        "przelot",
+        "paski"
+      ]
+    },
+    "tytulYT": "Ta rolka bez kamery | automatyzacja marketingu",
+    "opisYT": "Ta rolka bez kamery.\n\nMówimy wprost, co u nas robi AI, a czego nie zrobi za nikogo. Obietnica „wszystko zrobi sztuczna inteligencja\" kończy się rozczarowaniem po pierwszym miesiącu.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#marketingdlafirm #rolki #automatyzacja #aiwmarketingu #zovu",
+    "podpisTT": "Ta rolka bez kamery.\n\nMówimy wprost, co u nas robi AI, a czego nie zrobi za nikogo.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#marketingdlafirm #rolki #automatyzacja #aiwmarketingu"
   }
 ]

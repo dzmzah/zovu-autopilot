@@ -1,19 +1,19 @@
 {
-  "scenariusz": 0,
-  "kiedy": "2026-12-05T20:09:33.313Z",
+  "scenariusz": 19,
+  "kiedy": "2026-12-06T00:02:32.406Z",
   "muzyka": 3,
-  "wydanie": 157,
+  "wydanie": 159,
   "grafikaScen": 7,
   "tloGrafika": 0,
   "muzykaGrafika": 12,
   "typRolki": 0,
   "slotRolki": 0,
   "muzykaOstatnie": [
+    "pxb-beats-workout-66sec.mp3",
+    "mx-energia-1068.mp3",
     "mx-house-124.mp3",
     "mx-funk-1077.mp3",
     "mx-chill-175.mp3",
-    "mx-house-161.mp3",
-    "mx-sport-126.mp3",
-    "mx-hiphop-282.mp3"
+    "mx-house-161.mp3"
   ]
 }
