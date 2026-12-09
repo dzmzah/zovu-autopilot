@@ -4536,5 +4536,53 @@
     "tytulYT": "Rolka pada w 3 sekundy | marketing dla firm",
     "opisYT": "Rolka pada w 3 sekundy.\n\nProblem prawie nigdy nie leży w treści. Leży w pierwszych trzech sekundach — i to jest do naprawienia w jeden wieczór.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#reklama #marketingdlafirm #algorytminstagrama #pierwszesekundy #zovu",
     "podpisTT": "Rolka pada w 3 sekundy.\n\nProblem prawie nigdy nie leży w treści.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#reklama #marketingdlafirm #algorytminstagrama #pierwszesekundy"
+  },
+  {
+    "plik": "auto-2026-12-09-1.mp4",
+    "kiedy": "2026-12-12T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Wiadomości zero? 3 powody.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#malafirma #marketing #pozyskiwanieklientow #sprzedaz #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-dlaczego-nikt-nie-pisze.mp4",
+    "scenariusz": "dlaczego-nikt-nie-pisze",
+    "forma": "lista",
+    "temat": "dlaczego profil nie generuje wiadomości",
+    "dlugosc": 30.35,
+    "planow": 26,
+    "tempo": [
+      2,
+      3.1,
+      3.8,
+      4.3,
+      3.1,
+      3.9,
+      3.1
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "papier",
+      "font": "tight8",
+      "muzyka": "mx-funk-1077.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "marka",
+      "style": [
+        "slowo",
+        "czat",
+        "mem"
+      ],
+      "przejscia": [
+        "szyba",
+        "blysk"
+      ]
+    },
+    "tytulYT": "Wiadomości zero? 3 powody | social media dla firmy",
+    "opisYT": "Wiadomości zero? 3 powody.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\nzovu.pl\n\n#malafirma #marketing #pozyskiwanieklientow #sprzedaz #zovu",
+    "podpisTT": "Wiadomości zero? 3 powody.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#malafirma #marketing #pozyskiwanieklientow #sprzedaz"
   }
 ]
