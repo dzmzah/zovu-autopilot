@@ -4594,5 +4594,53 @@
     "tytulYT": "Wiadomości zero? 3 powody | social media dla firmy",
     "opisYT": "Wiadomości zero? 3 powody.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\nzovu.pl\n\n#malafirma #marketing #pozyskiwanieklientow #sprzedaz #zovu",
     "podpisTT": "Wiadomości zero? 3 powody.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#malafirma #marketing #pozyskiwanieklientow #sprzedaz"
+  },
+  {
+    "plik": "auto-2026-12-10-1.mp4",
+    "kiedy": "2026-12-13T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Kiedy rolka, a kiedy zwykły post?\n\nKto robi tylko jedno z dwóch, stoi w miejscu. Nie wiesz, co u ciebie kuleje?\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#wlasnafirma #reklama #prowadzeniesocialmedia #rolkidlafirm #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-rolka-czy-post.mp4",
+    "scenariusz": "rolka-czy-post",
+    "forma": "pytanie",
+    "temat": "kiedy rolka, a kiedy zwykły post",
+    "dlugosc": 23.77,
+    "planow": 18,
+    "tempo": [
+      3.4,
+      2.6,
+      4.2,
+      3.4,
+      3.6,
+      4.5,
+      4.7
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "jasny",
+      "font": "serif",
+      "muzyka": "mx-chill-105.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "wyslij",
+      "style": [
+        "split",
+        "post",
+        "mem"
+      ],
+      "przejscia": [
+        "paski",
+        "przelot"
+      ]
+    },
+    "tytulYT": "Kiedy rolka, a kiedy zwykły post? | rolki dla firm",
+    "opisYT": "Kiedy rolka, a kiedy zwykły post?\n\nKto robi tylko jedno z dwóch, stoi w miejscu. Nie wiesz, co u ciebie kuleje?\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#wlasnafirma #reklama #prowadzeniesocialmedia #rolkidlafirm #zovu",
+    "podpisTT": "Kiedy rolka, a kiedy zwykły post?\n\nKto robi tylko jedno z dwóch, stoi w miejscu.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#wlasnafirma #reklama #prowadzeniesocialmedia #rolkidlafirm"
   }
 ]
