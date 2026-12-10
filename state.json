@@ -1,12 +1,12 @@
 {
- "topic": 52,
- "format": 1,
- "bg": 2,
- "counter": 255,
- "trendDay": "2026-12-09",
+ "topic": 53,
+ "format": 2,
+ "bg": 3,
+ "counter": 256,
+ "trendDay": "2026-12-10",
  "posted": "2026-12-09-pm",
  "wznowiono": "2026-08-09T22:28:22.894Z",
- "rezerwaP": 7,
+ "rezerwaP": 8,
  "rezerwaK": 0,
  "ostatniaPublikacja": "2026-12-09T17:45:08.518Z",
  "redakcja": {
