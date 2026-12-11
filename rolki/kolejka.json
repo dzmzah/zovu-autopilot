@@ -4647,5 +4647,51 @@
     "tytulYT": "Kiedy rolka, a kiedy zwykły post? | rolki dla firm",
     "opisYT": "Kiedy rolka, a kiedy zwykły post?\n\nKto robi tylko jedno z dwóch, stoi w miejscu. Nie wiesz, co u ciebie kuleje?\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#wlasnafirma #reklama #prowadzeniesocialmedia #rolkidlafirm #zovu",
     "podpisTT": "Kiedy rolka, a kiedy zwykły post?\n\nKto robi tylko jedno z dwóch, stoi w miejscu.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#wlasnafirma #reklama #prowadzeniesocialmedia #rolkidlafirm"
+  },
+  {
+    "plik": "auto-2026-12-11-1.mp4",
+    "kiedy": "2026-12-14T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Tej rolki nikt nie nagrał.\n\nNie było kamery, planu zdjęciowego ani człowieka przed obiektywem. Nie zastąpi to prawdziwych zdjęć twojego miejsca. Ale gdy termin był na wczoraj — robi robotę.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#rolki #malafirma #wideomarketing #montazwideo #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-kulisy-bez-kamery.mp4",
+    "scenariusz": "kulisy-bez-kamery",
+    "forma": "kulisy",
+    "temat": "jak powstaje ta rolka",
+    "dlugosc": 20.14,
+    "planow": 18,
+    "tempo": [
+      3.3,
+      3.1,
+      2.3,
+      4.1,
+      4.4
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "ogien",
+      "font": "tight",
+      "muzyka": "mx-house-124.mp3",
+      "material": "kulisy",
+      "glos": "domyslny",
+      "zakonczenie": "pytanie",
+      "style": [
+        "mem",
+        "notatka",
+        "czat"
+      ],
+      "przejscia": [
+        "szyba",
+        "blysk"
+      ]
+    },
+    "tytulYT": "Tej rolki nikt nie nagrał | rolki dla firm",
+    "opisYT": "Tej rolki nikt nie nagrał.\n\nNie było kamery, planu zdjęciowego ani człowieka przed obiektywem. Nie zastąpi to prawdziwych zdjęć twojego miejsca. Ale gdy termin był na wczoraj — robi robotę.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\nzovu.pl\n\n#rolki #malafirma #wideomarketing #montazwideo #zovu",
+    "podpisTT": "Tej rolki nikt nie nagrał.\n\nNie było kamery, planu zdjęciowego ani człowieka przed obiektywem.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#rolki #malafirma #wideomarketing #montazwideo"
   }
 ]
