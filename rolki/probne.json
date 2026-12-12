@@ -252,7 +252,7 @@
     "kiedy": "2026-12-09T00:56:31.050Z"
   },
   {
-    "dzien": "2026-12-11",
+    "dzien": "2026-12-12",
     "plik": "auto-2026-11-20-1.mp4",
     "scenariusz": "Ile kosztuje rolka, jeśli robisz ją sam",
     "oryginal": "17914189959560611",
@@ -261,6 +261,6 @@
     "podpis": "Ile kosztuje rolka, jeśli robisz ją sam.",
     "status": "blad",
     "blad": "me/media: {\"message\":\"Application does not have permission for this action\",\"type\":\"OAuthException\",\"code\":10,\"error_subcode\":2207081,\"is_transient\":false,\"error_user_title\":\"Trial Reel Not Enough Followers\",\"error_user_msg\":\"The instagram account does not meet the trial reel follower requirement to",
-    "kiedy": "2026-12-11T07:16:40.545Z"
+    "kiedy": "2026-12-12T07:12:38.344Z"
   }
 ]
