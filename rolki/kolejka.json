@@ -4746,5 +4746,52 @@
     "tytulYT": "Ile masz czasu na zatrzymanie widza? | marketing dla firm",
     "opisYT": "Ile masz czasu na zatrzymanie widza?\n\nW tym czasie widz nie ocenia jakości montażu ani światła. Sprawdza jedną rzecz: czy to o nim. Reszta rolki dopiero po tym ma sens.\n\nProwadzimy to za firmy w całej Polsce. Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#reklama #marketingdlafirm #pierwszesekundy #zasiegi #zovu",
     "podpisTT": "Ile masz czasu na zatrzymanie widza?\n\nW tym czasie widz nie ocenia jakości montażu ani światła.\n\nProwadzimy to za firmy w całej Polsce. Napisz ROLKA w wiadomości.\n\n#reklama #marketingdlafirm #pierwszesekundy #zasiegi"
+  },
+  {
+    "plik": "auto-2026-12-14-1.mp4",
+    "kiedy": "2026-12-16T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Czy trzeba publikować codziennie?\n\nDwa przemyślane posty biją siedem byle jakich, bo algorytm liczy, ile osób zostało — a nie ile razy coś wrzuciłeś.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#socialmedia #wlasnafirma #instagramdlafirm #tresci #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-mit-codziennie.mp4",
+    "scenariusz": "mit-codziennie",
+    "forma": "mit",
+    "temat": "czy trzeba publikować codziennie",
+    "dlugosc": 23.49,
+    "planow": 26,
+    "tempo": [
+      1.9,
+      2.5,
+      3.5,
+      3.8,
+      3.9,
+      3.7
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "papier",
+      "font": "tight8",
+      "muzyka": "mx-hiphop-224.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "pytanie",
+      "style": [
+        "slowo",
+        "post",
+        "czat"
+      ],
+      "przejscia": [
+        "paski",
+        "iris"
+      ]
+    },
+    "tytulYT": "Czy trzeba publikować codziennie? | marketing dla firm",
+    "opisYT": "Czy trzeba publikować codziennie?\n\nDwa przemyślane posty biją siedem byle jakich, bo algorytm liczy, ile osób zostało — a nie ile razy coś wrzuciłeś.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#socialmedia #wlasnafirma #instagramdlafirm #tresci #zovu",
+    "podpisTT": "Czy trzeba publikować codziennie?\n\nDwa przemyślane posty biją siedem byle jakich, bo algorytm liczy, ile osób zostało — a nie ile razy coś wrzuciłeś.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#socialmedia #wlasnafirma #instagramdlafirm #tresci"
   }
 ]
