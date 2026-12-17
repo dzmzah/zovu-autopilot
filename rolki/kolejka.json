@@ -4850,5 +4850,52 @@
     "tytulYT": "Jak przepisać opis profilu? | social media dla firmy",
     "opisYT": "Jak przepisać opis profilu?\n\nZamień go na jedno zdanie: co robisz i dla kogo. Nagle wiadomo, po co do ciebie pisać.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#malafirma #marketing #tresci #prowadzeniesocialmedia #zovu",
     "podpisTT": "Jak przepisać opis profilu?\n\nZamień go na jedno zdanie: co robisz i dla kogo.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\n#malafirma #marketing #tresci #prowadzeniesocialmedia"
+  },
+  {
+    "plik": "auto-2026-12-17-1-2.mp4",
+    "kiedy": "2026-12-18T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Ile postów trzeba, żeby ruszyło?\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#marketingdlafirm #rolki #prowadzeniesocialmedia #instagramdlafirm #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-pytanie-z-dm.mp4",
+    "scenariusz": "pytanie-z-dm",
+    "forma": "pytanie",
+    "temat": "ile postów trzeba, żeby ruszyło",
+    "dlugosc": 24.85,
+    "planow": 24,
+    "tempo": [
+      2.7,
+      3.8,
+      3.8,
+      4,
+      4.4,
+      3.1
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "ogien",
+      "font": "tight",
+      "muzyka": "mx-chill-150.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "marka",
+      "style": [
+        "mem",
+        "slowo",
+        "post"
+      ],
+      "przejscia": [
+        "paski",
+        "szyba"
+      ]
+    },
+    "tytulYT": "Ile postów trzeba, żeby ruszyło? | social media dla firmy",
+    "opisYT": "Ile postów trzeba, żeby ruszyło?\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\nzovu.pl\n\n#marketingdlafirm #rolki #prowadzeniesocialmedia #instagramdlafirm #zovu",
+    "podpisTT": "Ile postów trzeba, żeby ruszyło?\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#marketingdlafirm #rolki #prowadzeniesocialmedia #instagramdlafirm"
   }
 ]
