@@ -4803,5 +4803,52 @@
       "youtube": "ya2uNyHjBPE",
       "facebook": "1151326457821759"
     }
+  },
+  {
+    "plik": "auto-2026-12-17-1.mp4",
+    "kiedy": "2026-12-19T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Jak przepisać opis profilu?\n\nZamień go na jedno zdanie: co robisz i dla kogo. Nagle wiadomo, po co do ciebie pisać.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\n#malafirma #marketing #tresci #prowadzeniesocialmedia #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-opis-profilu-przed-po.mp4",
+    "scenariusz": "opis-profilu-przed-po",
+    "forma": "przed-po",
+    "temat": "jak przepisać opis profilu",
+    "dlugosc": 22.81,
+    "planow": 21,
+    "tempo": [
+      2.3,
+      2.8,
+      4,
+      3.9,
+      4,
+      3.7
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "jasny",
+      "font": "serif",
+      "muzyka": "mx-funk-1077.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "wyslij",
+      "style": [
+        "split",
+        "notatka",
+        "mem"
+      ],
+      "przejscia": [
+        "blysk",
+        "przelot"
+      ]
+    },
+    "tytulYT": "Jak przepisać opis profilu? | social media dla firmy",
+    "opisYT": "Jak przepisać opis profilu?\n\nZamień go na jedno zdanie: co robisz i dla kogo. Nagle wiadomo, po co do ciebie pisać.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#malafirma #marketing #tresci #prowadzeniesocialmedia #zovu",
+    "podpisTT": "Jak przepisać opis profilu?\n\nZamień go na jedno zdanie: co robisz i dla kogo.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\n#malafirma #marketing #tresci #prowadzeniesocialmedia"
   }
 ]
