@@ -1,19 +1,19 @@
 {
-  "scenariusz": 9,
-  "kiedy": "2026-12-17T15:38:38.169Z",
+  "scenariusz": 11,
+  "kiedy": "2026-12-18T10:37:08.300Z",
   "muzyka": 3,
-  "wydanie": 173,
+  "wydanie": 174,
   "grafikaScen": 7,
   "tloGrafika": 0,
   "muzykaGrafika": 12,
   "typRolki": 0,
   "slotRolki": 0,
   "muzykaOstatnie": [
+    "mx-house-161.mp3",
     "mx-chill-150.mp3",
     "mx-funk-1077.mp3",
     "mx-hiphop-224.mp3",
     "mx-energia-1116.mp3",
-    "mx-house-124.mp3",
-    "mx-funk-1060.mp3"
+    "mx-house-124.mp3"
   ]
 }
