@@ -4941,5 +4941,53 @@
     "tytulYT": "Cztery strony które zrobiliśmy | strona internetowa dla firmy",
     "opisYT": "Cztery strony które zrobiliśmy.\n\nProwadzimy to za firmy w całej Polsce. Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#wlasnafirma #reklama #marketingdlafirm #instagramdlafirm #zovu",
     "podpisTT": "Cztery strony które zrobiliśmy.\n\nProwadzimy to za firmy w całej Polsce. Napisz ROLKA w wiadomości.\n\n#wlasnafirma #reklama #marketingdlafirm #instagramdlafirm"
+  },
+  {
+    "plik": "auto-2026-12-19-1.mp4",
+    "kiedy": "2026-12-21T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Dziesięć minut materiał na tydzień.\n\nTrzy ujęcia, które ma u siebie każdy — mechanik, fryzjer, stolarz, cukiernik. Nagrywasz telefonem, między jedną robotą a drugą.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#marketing #socialmedia #aiwmarketingu #kulisypracy #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-dziesiec-minut-w-warsztacie.mp4",
+    "scenariusz": "dziesiec-minut-w-warsztacie",
+    "forma": "kulisy",
+    "temat": "co nagrać w warsztacie w dziesięć minut",
+    "dlugosc": 27.4,
+    "planow": 24,
+    "tempo": [
+      3,
+      3.8,
+      2.3,
+      1.9,
+      2.8,
+      3.9,
+      3.7
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "jasny",
+      "font": "tight8",
+      "muzyka": "mx-elektro-132.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "pytanie",
+      "style": [
+        "slowo",
+        "notatka",
+        "czat"
+      ],
+      "przejscia": [
+        "szyba",
+        "iris"
+      ]
+    },
+    "tytulYT": "Dziesięć minut materiał na tydzień | marketing dla firm",
+    "opisYT": "Dziesięć minut materiał na tydzień.\n\nTrzy ujęcia, które ma u siebie każdy — mechanik, fryzjer, stolarz, cukiernik. Nagrywasz telefonem, między jedną robotą a drugą.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#marketing #socialmedia #aiwmarketingu #kulisypracy #zovu",
+    "podpisTT": "Dziesięć minut materiał na tydzień.\n\nTrzy ujęcia, które ma u siebie każdy — mechanik, fryzjer, stolarz, cukiernik.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#marketing #socialmedia #aiwmarketingu #kulisypracy"
   }
 ]
