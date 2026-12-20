@@ -4994,5 +4994,51 @@
     "tytulYT": "Dziesięć minut materiał na tydzień | marketing dla firm",
     "opisYT": "Dziesięć minut materiał na tydzień.\n\nTrzy ujęcia, które ma u siebie każdy — mechanik, fryzjer, stolarz, cukiernik. Nagrywasz telefonem, między jedną robotą a drugą.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#marketing #socialmedia #aiwmarketingu #kulisypracy #zovu",
     "podpisTT": "Dziesięć minut materiał na tydzień.\n\nTrzy ujęcia, które ma u siebie każdy — mechanik, fryzjer, stolarz, cukiernik.\n\nNie masz na to czasu? Napisz ROLKA w wiadomości.\n\n#marketing #socialmedia #aiwmarketingu #kulisypracy"
+  },
+  {
+    "plik": "auto-2026-12-20-1.mp4",
+    "kiedy": "2026-12-22T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Ta rolka zero złotych.\n\nMateriał, głos, montaż i publikacja — wszystko poszło z darmowych narzędzi, na cudzym serwerze, o szóstej rano. Płacisz nie za render. Płacisz za to, że ktoś wcześniej wymyślił, co ma być na ekranie i w jakiej kolejności.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\n#rolki #malafirma #montazwideo #automatyzacja #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-ile-kosztuje-ta-rolka.mp4",
+    "scenariusz": "ile-kosztuje-ta-rolka",
+    "forma": "kulisy",
+    "temat": "ile kosztuje zrobienie jednej rolki",
+    "dlugosc": 23.97,
+    "planow": 24,
+    "tempo": [
+      4.4,
+      1.8,
+      2.6,
+      3.8,
+      2.6
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "papier",
+      "font": "serif",
+      "muzyka": "mx-chill-234.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "wyslij",
+      "style": [
+        "split",
+        "post",
+        "mem"
+      ],
+      "przejscia": [
+        "iris",
+        "blysk"
+      ]
+    },
+    "tytulYT": "Ta rolka zero złotych | rolki dla firm",
+    "opisYT": "Ta rolka zero złotych.\n\nMateriał, głos, montaż i publikacja — wszystko poszło z darmowych narzędzi, na cudzym serwerze, o szóstej rano. Płacisz nie za render. Płacisz za to, że ktoś wcześniej wymyślił, co ma być na ekranie i w jakiej kolejności.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#rolki #malafirma #montazwideo #automatyzacja #zovu",
+    "podpisTT": "Ta rolka zero złotych.\n\nMateriał, głos, montaż i publikacja — wszystko poszło z darmowych narzędzi, na cudzym serwerze, o szóstej rano.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\n#rolki #malafirma #montazwideo #automatyzacja"
   }
 ]
