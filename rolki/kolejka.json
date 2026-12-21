@@ -5045,5 +5045,44 @@
     "tytulYT": "Ta rolka zero złotych | rolki dla firm",
     "opisYT": "Ta rolka zero złotych.\n\nMateriał, głos, montaż i publikacja — wszystko poszło z darmowych narzędzi, na cudzym serwerze, o szóstej rano. Płacisz nie za render. Płacisz za to, że ktoś wcześniej wymyślił, co ma być na ekranie i w jakiej kolejności.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#rolki #malafirma #montazwideo #automatyzacja #zovu",
     "podpisTT": "Ta rolka zero złotych.\n\nMateriał, głos, montaż i publikacja — wszystko poszło z darmowych narzędzi, na cudzym serwerze, o szóstej rano.\n\nChcesz takie rolki dla swojej firmy? Napisz ROLKA w wiadomości.\n\n#rolki #malafirma #montazwideo #automatyzacja"
+  },
+  {
+    "plik": "auto-2026-12-21-1.mp4",
+    "kiedy": "2026-12-23T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Strona czy instagram.\n\nOdpowiedź zależy wyłącznie od tego, gdzie klient cię szuka. Rozbieramy to w 20 sekund.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#reklama #marketingdlafirm #instagramdlafirm #tresci #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-strona-czy-instagram.mp4",
+    "scenariusz": "strona-czy-instagram",
+    "forma": "pytanie",
+    "temat": "od czego zacząć: strona czy profil",
+    "dlugosc": 33.38,
+    "planow": 28,
+    "tempo": [
+      2.6,
+      2.5,
+      2.7,
+      3.1,
+      2.7,
+      2.6,
+      3.1
+    ],
+    "montaz": {
+      "format": "typo",
+      "paleta": "jasny",
+      "font": "tight",
+      "muzyka": "mx-chill-1023.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "marka"
+    },
+    "tytulYT": "Strona czy instagram | strona internetowa dla firmy",
+    "opisYT": "Strona czy instagram.\n\nOdpowiedź zależy wyłącznie od tego, gdzie klient cię szuka. Rozbieramy to w 20 sekund.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\nzovu.pl\n\n#reklama #marketingdlafirm #instagramdlafirm #tresci #zovu",
+    "podpisTT": "Strona czy instagram.\n\nOdpowiedź zależy wyłącznie od tego, gdzie klient cię szuka.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#reklama #marketingdlafirm #instagramdlafirm #tresci"
   }
 ]
