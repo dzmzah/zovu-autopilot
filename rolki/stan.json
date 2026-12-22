@@ -1,19 +1,19 @@
 {
-  "scenariusz": 16,
-  "kiedy": "2026-12-21T11:54:58.396Z",
+  "scenariusz": 23,
+  "kiedy": "2026-12-22T11:41:30.181Z",
   "muzyka": 3,
-  "wydanie": 177,
+  "wydanie": 178,
   "grafikaScen": 7,
   "tloGrafika": 0,
   "muzykaGrafika": 12,
   "typRolki": 0,
   "slotRolki": 0,
   "muzykaOstatnie": [
+    "pixabay-audio_b7259abb71.mp3",
     "mx-chill-1023.mp3",
     "mx-chill-234.mp3",
     "mx-elektro-132.mp3",
     "mx-house-161.mp3",
-    "mx-chill-150.mp3",
-    "mx-funk-1077.mp3"
+    "mx-chill-150.mp3"
   ]
 }

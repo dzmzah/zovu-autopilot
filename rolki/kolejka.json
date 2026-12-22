@@ -5089,5 +5089,51 @@
     "tytulYT": "Strona czy instagram | strona internetowa dla firmy",
     "opisYT": "Strona czy instagram.\n\nOdpowiedź zależy wyłącznie od tego, gdzie klient cię szuka. Rozbieramy to w 20 sekund.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\nzovu.pl\n\n#reklama #marketingdlafirm #instagramdlafirm #tresci #zovu",
     "podpisTT": "Strona czy instagram.\n\nOdpowiedź zależy wyłącznie od tego, gdzie klient cię szuka.\n\nNapisz ROLKA w wiadomości, a pokażemy, jak to zrobić u ciebie.\n\n#reklama #marketingdlafirm #instagramdlafirm #tresci"
+  },
+  {
+    "plik": "auto-2026-12-22-1.mp4",
+    "kiedy": "2026-12-24T21:00:00+01:00",
+    "sieci": [
+      "ig",
+      "fb",
+      "yt",
+      "tt"
+    ],
+    "tekst": "Lektor przeczytał to źle.\n\nŻadnego z tych błędów nie widać w logach. Widać dopiero, jak się obejrzy i posłucha.\n\nProwadzimy to za firmy w całej Polsce. Napisz ROLKA w wiadomości.\n\n#socialmedia #wlasnafirma #aiwmarketingu #kulisypracy #zovu",
+    "opublikowano": null,
+    "zrodlo": "auto-co-sie-psuje.mp4",
+    "scenariusz": "co-sie-psuje",
+    "forma": "kulisy",
+    "temat": "co się psuje, kiedy rolkę składa automat",
+    "dlugosc": 20.1,
+    "planow": 27,
+    "tempo": [
+      3.7,
+      2.2,
+      4.5,
+      4.3,
+      3.1
+    ],
+    "montaz": {
+      "format": "miks",
+      "paleta": "ogien",
+      "font": "serif",
+      "muzyka": "pixabay-audio_b7259abb71.mp3",
+      "material": "stok",
+      "glos": "domyslny",
+      "zakonczenie": "blysk",
+      "style": [
+        "mem",
+        "slowo",
+        "czat"
+      ],
+      "przejscia": [
+        "przelot",
+        "szyba"
+      ]
+    },
+    "tytulYT": "Lektor przeczytał to źle | rolki dla firm",
+    "opisYT": "Lektor przeczytał to źle.\n\nŻadnego z tych błędów nie widać w logach. Widać dopiero, jak się obejrzy i posłucha.\n\nProwadzimy to za firmy w całej Polsce. Napisz ROLKA w wiadomości.\n\nzovu.pl\n\n#socialmedia #wlasnafirma #aiwmarketingu #kulisypracy #zovu",
+    "podpisTT": "Lektor przeczytał to źle.\n\nŻadnego z tych błędów nie widać w logach.\n\nProwadzimy to za firmy w całej Polsce. Napisz ROLKA w wiadomości.\n\n#socialmedia #wlasnafirma #aiwmarketingu #kulisypracy"
   }
 ]
